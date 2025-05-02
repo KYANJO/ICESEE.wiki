@@ -1,5 +1,4 @@
 ---
-## Installation
 ### Prerequisites
 
 To run specific applications such as `icepack` or `issm`, you must first install the external dependencies listed in `external_requirements.txt`. These include libraries such as:
